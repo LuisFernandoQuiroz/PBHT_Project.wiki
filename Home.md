@@ -6,6 +6,7 @@ Info basica del proposito del programa en [README.md](https://github.com/LuisFer
 - [Uso y Contribucion]()
 
 ### Requerimientos
+- Eclipse IDE for Enterprise and Web Developers
 - Java(TM) SE Runtime Environment 17.0.6
 - Apache Tomcat 10.1
 - MySQL Connector/J 8+
