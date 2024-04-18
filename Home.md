@@ -2,8 +2,8 @@
 Info basica del proposito del programa en [README.md](https://github.com/LuisFernandoQuiroz/PBHT_Project/blob/main/README.md)
 
 ### Tabla de contenidos
-- [Setup]()
-- [Uso y Contribucion]()
+- [Setup](https://github.com/LuisFernandoQuiroz/PBHT_Project/wiki/Setup)
+- [Uso y Contribucion](https://github.com/LuisFernandoQuiroz/PBHT_Project/wiki/Uso-y-contribucion)
 
 ### Requerimientos
 - Eclipse IDE for Enterprise and Web Developers
